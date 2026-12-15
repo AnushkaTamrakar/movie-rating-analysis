@@ -29,7 +29,7 @@ Online rating data is easy to misread. A movie with one 5-star rating has a "per
 
 After cleaning, the data contains **100,000 ratings from 943 users on 1,682 movies**, collected between September 1997 and April 1998. Only about 6.3% of all possible user-movie pairs have a rating.
 
-**Source:** [Add where you obtained the dataset and check its terms of use before publishing]
+**Source:** https://www.kaggle.com/datasets/dev0914sharma/dataset
 
 **Cleaning notes**
 - No missing values, no duplicate rows, and every rating is between 1 and 5.
@@ -93,7 +93,7 @@ Movies were clustered using two features, the number of ratings and the average 
 - **Averages from few ratings are unreliable.** 70 movies average exactly 1.0 and 10 average exactly 5.0, all with very few ratings. Movies with 5 or fewer ratings have averages spread about 2.5 times more widely than movies with 100 or more.
 - **Movies with more ratings tend to have higher averages** (correlation 0.43).
 
-![Rating distribution](images/rating distribution.png)
+![Rating distribution](images/rating%20distribution.png)
 
 ### Most popular vs highest rated
 
@@ -101,7 +101,7 @@ Movies were clustered using two features, the number of ratings and the average 
 - The highest-rated movies (minimum 100 ratings) are mostly acclaimed classics such as *Schindler's List*, *Casablanca* and *Rear Window*.
 - Only *Star Wars* appears in both top-10 lists. *Liar Liar* has 485 ratings but averages only 3.16, while *A Close Shave* averages 4.49 from 112 ratings.
 
-![Top 10 most rated movies](images/top 10 popular.png)
+![Top 10 most rated movies](images/top%2010%20poular.png)
 
 ### Recommendation system
 
@@ -124,7 +124,7 @@ Six of the ten movies in the average-only top 10 stay in this list. Four drop ou
 
 The notebook includes a `recommend_movies()` function that takes a movie title and returns popular recommendations. **This is a popularity-based system, not a personalized one.** It does not use the user's tastes or the content of the movie, and the title entered is only used to exclude that movie from the list.
 
-![Top 10 recommended movies](images/top 10 recommended.png)
+![Top 10 recommended movies](images/top%2010%20recommend.png)
 
 ### K-Means clustering (k = 3)
 
@@ -138,7 +138,7 @@ Cluster 0 holds 14% of the movies but 53% of all ratings, and all 10 recommended
 
 *Cluster numbers can differ between machines or library versions, so clusters were identified by their profiles, not their numbers.*
 
-![K-Means clusters](images/kmeans clusters.png)
+![K-Means clusters](images/k%20means%20clusters.png)
 
 ---
 
